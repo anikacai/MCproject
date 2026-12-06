@@ -1,22 +1,17 @@
 
 /*
- * Class: CMSC 201
- * Project: Project 6
- * Instructor: [Instructor Name]
- * Description: Tests the length, charAt, substring, and
- *              indexOf methods of the String class.
- * Date: 12/06/2026
- * Platform/Compiler: Eclipse IDE
- *
- * Print your Name here: [Your Name]
- */
+* Class: CMSC201
+* Instructor: Professor Grinberg
+* Description: Testing the String Methods
+* Due: 12/14/26
+* Project number 6
+* Platform/Compiler: Eclipse and Command Line
+* I pledge that I have completed the programming assignment independently.
+I have not copied the code from a student or any source.
+I have not given my code to any student.
+Print your Name here: Anika Cai
+*/
 
-/**
- * This class tests four methods of the Java String class
- * using JUnit.
- *
- * @author [Your Name]
- */
 import org.junit.Test;
 import static org.junit.Assert.*;
 
